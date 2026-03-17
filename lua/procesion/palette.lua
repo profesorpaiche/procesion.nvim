@@ -1,8 +1,9 @@
 return {
     -- Main
+    morado      = "#a08aea",
+    -- Secondaries
     rojo        = "#f2240d",
     fucsia      = "#fe6794",
-    morado      = "#a08aea",
     azul        = "#75aef0",
     aqua        = "#7de8b1",
     verde       = "#a0f075",

@@ -4,7 +4,7 @@ local colors = require("procesion.palette")
 EME.setup = function()
     return {
         -- Editor
-                Cursor                  = { fg = colors.grises[2], bg = colors.grises[11] },
+        Cursor                          = { fg = colors.grises[2], bg = colors.grises[11] },
         lCursor                         = { fg = colors.grises[2], bg = colors.grises[11] },
         CursorIM                        = { fg = colors.grises[2], bg = colors.grises[11] },
         CursorLine                      = { bg = colors.grises[1] },
@@ -77,9 +77,9 @@ EME.setup = function()
         DiagnosticOk                    = { fg = colors.aqua },
         -- Main Highlights
         Comment                         = { fg = colors.grises[6], italic = true },
-        Constant                        = { fg = colors.azul },
+        Constant                        = { fg = colors.aqua },
         String                          = { fg = colors.crema, italic = true },
-        Special                         = { fg = colors.lima, italic = true },
+        Special                         = { fg = colors.verde, italic = true },
         SpecialChar                     = { fg = colors.madera },
         ["@string.special"]             = { fg = colors.madera },
         ["@string.escape"]              = { fg = colors.madera },
@@ -90,7 +90,7 @@ EME.setup = function()
         Delimeter                       = { fg = colors.lavanda },
         ["@punctuation"]                = { fg = colors.lavanda },
         ["@punctuation.special.python"] = { fg = colors.madera },
-        Operator                        = { fg = colors.rosa },
+        Operator                        = { fg = colors.lavanda },
         Identifier                      = { fg = colors.grises[11] },
         ["@variable"]                   = { fg = colors.grises[11] },
         ["@variable.member"]            = { fg = colors.grises[10] },
@@ -101,15 +101,16 @@ EME.setup = function()
         Statement                       = { fg = colors.morado, italic = true },
         Keyword                         = { fg = colors.lavanda, italic = true, bold = true },
         PreProc                         = { fg = colors.azul },
-        ["@keyword.import"]             = { fg = colors.azul },
+        ["@keyword.import"]             = { fg = colors.rosa, bold = true },
         ["@keyword.return"]             = { fg = colors.fucsia, bold = true, italic = true, },
-        ["@constructor"]                = { fg = colors.azul },
-        ["@constructor.lua"]            = { fg = colors.lavanda },
+        ["@module.python"]              = { fg = colors.grises[11] },
         Exception                       = { fg = colors.escarlata, bold = true },
         ["@keyword.exception"]          = { fg = colors.escarlata, bold = true },
-        Type                            = { fg = colors.aqua },
+        Type                            = { fg = colors.azul },
         ["@type.builtin"]               = { fg = colors.aqua },
         ["@type.builtin.python"]        = { },
+        ["@constructor"]                = { fg = colors.azul, bold = true },
+        ["@constructor.lua"]            = { fg = colors.lavanda },
         Underlined                      = { fg = colors.aqua, underline = true },
         Tag                             = { fg = colors.lavanda },
         -- Markdown and markup
@@ -131,6 +132,7 @@ EME.setup = function()
         ["@label.markdown"]             = { fg = colors.lavanda, bold = true, italic = true },
         ["@markup.raw.block"]           = { fg = colors.grises[5] },
         ["@markup.raw.markdown_inline"] = { fg = colors.lavanda },
+        -- Highlights related to plugins
         -- Mini
         -- Notifications
         MiniNotifyNormal                = { bg = colors.casi_negro }, -- NOTE: Tied to `NormalFloat`
