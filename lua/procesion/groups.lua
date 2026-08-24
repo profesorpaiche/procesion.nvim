@@ -12,8 +12,8 @@ EME.setup = function()
         CursorLineNr                    = { fg = colors.golds[7], bg = colors.grays[1], bold = true },
 
         -- UI
-        VertSplit                       = { fg = colors.grays[7] },
-        WinSeparator                    = { fg = colors.grays[7] },
+        VertSplit                       = { fg = colors.grays[9] },
+        WinSeparator                    = { fg = colors.grays[9] },
         WinBar                          = { fg = colors.golds[6] },
         WinBarNC                        = { fg = colors.grays[11] },
         TabLine                         = { bg = colors.grays[3] },
@@ -39,9 +39,9 @@ EME.setup = function()
 
         -- Searching and highlighting
         Search                          = { fg = colors.grays[2], bg = colors.golds[6] },
-        Substitute                      = { fg = colors.grays[2], bg = colors.lavandas[6] },
+        Substitute                      = { fg = colors.grays[2], bg = colors.ciruelas[6] },
         CurSearch                       = { fg = colors.grays[2], bg = colors.lavandas[7], bold = true },
-        MatchParen                      = { fg = colors.golds[7], bold = true },
+        MatchParen                      = { fg = colors.golds[8], bold = true },
         QuickFixLine                    = { fg = colors.golds[6] },
         Debug                           = { fg = colors.ciruelas[5] },
 
@@ -78,19 +78,19 @@ EME.setup = function()
         SpellRare                       = { underline = true },
 
         -- Modes
-        Normal                          = { fg = colors.grays[14], bg = colors.grays[3] },
-        Visual                          = { bg = colors.grays[2] },
-        VisualNOS                       = { bg = colors.grays[2] },
+        Normal                          = { fg = colors.grays[15], bg = colors.grays[3] },
+        Visual                          = { bg = colors.grays[4] },
+        VisualNOS                       = { bg = colors.grays[4] },
 
         -- Diagnostics
-        DiagnosticError                 = { fg = colors.ciruelas[5] },
-        DiagnosticWarn                  = { fg = colors.golds[5] },
-        DiagnosticInfo                  = { fg = colors.olivas[5] },
+        DiagnosticError                 = { fg = colors.ciruelas[6] },
+        DiagnosticWarn                  = { fg = colors.golds[6] },
+        DiagnosticInfo                  = { fg = colors.olivas[6] },
         DiagnosticHint                  = { fg = colors.lavandas[5] },
         DiagnosticOk                    = { fg = colors.olivas[6] },
 
         -- Main Highlights
-        Comment                         = { fg = colors.grays[7], italic = true },
+        Comment                         = { fg = colors.grays[8], italic = true },
         Constant                        = { fg = colors.lavandas[6], bold = true },
         String                          = { fg = colors.golds[7], italic = true },
         Special                         = { fg = colors.olivas[5], italic = true },
@@ -101,7 +101,7 @@ EME.setup = function()
 
         Number                          = { fg = colors.golds[7] },
         Float                           = { fg = colors.golds[7] },
-        Boolean                         = { fg = colors.lavandas[6], bold = true },
+        Boolean                         = { fg = colors.golds[6], bold = true },
 
         Delimeter                       = { fg = colors.lavandas[5] },
         ["@punctuation"]                = { fg = colors.lavandas[5] },
@@ -109,9 +109,9 @@ EME.setup = function()
 
         Operator                        = { fg = colors.lavandas[5] },
 
-        Identifier                      = { fg = colors.grays[11] },
-        ["@variable"]                   = { fg = colors.grays[11] },
-        ["@variable.member"]            = { fg = colors.grays[10] },
+        Identifier                      = { fg = colors.grays[14] },
+        ["@variable"]                   = { fg = colors.grays[14] },
+        ["@variable.member"]            = { fg = colors.grays[12] },
         ["@variable.builtin"]           = { fg = colors.grays[10], italic = true },
         ["@variable.parameter"]         = { fg = colors.grays[10] },
 
@@ -141,8 +141,11 @@ EME.setup = function()
 
         -- Markdown and markup
         ["@markup.link"]                = { fg = colors.lavandas[6], underline = true },
+        pandocStrong                    = { fg = colors.golds[7], bold = true },
         ["@markup.strong"]              = { fg = colors.golds[7], bold = true },
+        pandocEmphasis                  = { italic = true },
         ["@markup.italic"]              = { italic = true },
+        pandocStrongInEmphasis          = { fg = colors.golds[7], bold = true, italic = true },
         ["@markup.strikethrough"]       = { strikethrough = true },
         ["@markup.underline"]            = { underline = true },
 
